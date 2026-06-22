@@ -15,13 +15,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code at tag
-        uses: actions/checkout@v4
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
         with:
           # Check out the specific tag that triggered the workflow
           ref: ${{ github.ref }}
 
       - name: Set up Deno
-        uses: denoland/setup-deno@v1
+        uses: denoland/setup-deno@11b63cf76cfcafb4e43f97b6cad24d8e8438f62d # v1.5.2
         # No need to specify deno-version here, v1.x is the default
         # and it's best to use the version the project was tagged with,
         # which setup-deno handles implicitly when checking out the tag.
