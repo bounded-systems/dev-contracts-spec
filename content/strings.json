@@ -1,0 +1,14 @@
+{
+  "name": {
+    "type": "name",
+    "value": "Dev Contracts Spec"
+  },
+  "tagline": {
+    "type": "tagline",
+    "value": "Canonical Zod schemas for the DevContracts framework."
+  },
+  "description": {
+    "type": "meta",
+    "value": "Defines the canonical Zod schemas for the DevContracts framework, enabling declarative specification of project configurations and ensuring consistency across project artifacts."
+  }
+}
